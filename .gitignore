@@ -33,3 +33,10 @@ dist/
 *.sqlite3
 
 .fetch-client/
+
+
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
